@@ -2,11 +2,11 @@
 
 Solución a la competencia de Kaggle **Playground Series S6E5**: predecir `PitNextLap`, es decir, si un piloto entrará a boxes en la **próxima vuelta**.
 
-**Caso de negocio (respuesta a un undercut):** el estratega de un equipo quiere saber, vuelta a vuelta, si un rival parará en la siguiente, para decidir si reacciona entrando a boxes o sigue en pista. Una falsa alarma cuesta más que una parada no avisada, por lo que el umbral de decisión se elige con F-β (β = 0,5) y con un análisis de costos.
+**Caso de negocio:** el estratega de un equipo quiere saber, vuelta a vuelta, si un rival parará en la siguiente, para decidir si reacciona entrando a boxes o sigue en pista. Una falsa alarma cuesta más que una parada no avisada, por lo que el umbral de decisión se elige con F-β (β = 0,5) y con un análisis de costos.
 
 ## Contenido del notebook
 
-`F1_Pit_Stops_Prediction.ipynb` (en español, con salidas incluidas para verlo directo en GitHub):
+`F1_Pit_Stops_Prediction.ipynb`:
 
 1. Configuración y carga de datos
 2. EDA
@@ -54,7 +54,7 @@ Con `USAR_GUARDADOS = True` (sección 1), los modelos y la búsqueda de Optuna s
 
 ## Datos
 
-Los datos son los de la competencia [Playground Series S6E5](https://www.kaggle.com/competitions/playground-series-s6e5) de Kaggle. Revisa las reglas y la licencia de la competencia antes de hacer público el repositorio.
+Los datos son los de la competencia [Playground Series S6E5](https://www.kaggle.com/competitions/playground-series-s6e5) de Kaggle.
 
 ## Versiones usadas
 
