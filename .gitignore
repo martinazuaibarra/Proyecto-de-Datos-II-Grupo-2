@@ -1,0 +1,17 @@
+# Datos extraídos del zip (el zip sí se versiona)
+data/*.csv
+
+# Artefactos generados al ejecutar el notebook
+oof_*.npy
+test_*.npy
+umbral_final.npy
+hiperparametros.json
+figuras/*.png
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

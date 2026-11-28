@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+scipy
+scikit-learn>=1.5
+matplotlib
+seaborn
+lightgbm>=4.5
+xgboost>=3.0
+catboost
+optuna
+shap>=0.46
+jupyterlab
